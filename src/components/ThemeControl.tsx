@@ -55,7 +55,7 @@ export function ThemeControl() {
     <div ref={rootRef} className="relative">
       <button
         type="button"
-        className="t-press t-press--icon t-focus-ring inline-flex h-10 w-10 items-center justify-center border border-line bg-surface text-ink"
+        className="t-press t-focus-ring inline-flex h-10 w-10 items-center justify-center rounded-full text-ink"
         aria-label={`Theme: ${preference}. Change theme`}
         aria-haspopup="menu"
         aria-expanded={open}
@@ -86,7 +86,7 @@ export function ThemeControl() {
           id={menuId}
           role="menu"
           aria-label="Theme"
-          className={`t-dropdown absolute right-0 z-50 mt-2 min-w-36 border border-line bg-raised p-1 shadow-[var(--shadow)] ${
+          className={`t-dropdown glass-strong glass-hairline absolute right-0 z-50 mt-2 min-w-40 rounded-2xl p-1.5 ${
             open ? 'is-open' : ''
           } ${closing ? 'is-closing' : ''}`}
         >
@@ -96,7 +96,7 @@ export function ThemeControl() {
               type="button"
               role="menuitemradio"
               aria-checked={preference === option.id}
-              className="t-focus-ring flex w-full items-center justify-between px-3 py-2 text-left text-sm text-ink hover:bg-surface"
+              className="t-focus-ring hover-surface flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-sm text-ink"
               onClick={() => {
                 setPreference(option.id)
                 closeMenu()
@@ -104,9 +104,7 @@ export function ThemeControl() {
             >
               {option.label}
               {preference === option.id ? (
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
-                  On
-                </span>
+                <span className="text-[12px] text-muted">On</span>
               ) : null}
             </button>
           ))}
@@ -149,6 +147,7 @@ function SystemIcon() {
         y="5"
         width="16"
         height="11"
+        rx="1.5"
         stroke="currentColor"
         strokeWidth="1.5"
       />

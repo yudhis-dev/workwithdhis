@@ -27,38 +27,38 @@ export function Nav() {
   }, [open])
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-canvas/92 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
+    <header className="pointer-events-none fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6">
+      <div className="pointer-events-auto mx-auto flex w-full max-w-5xl items-center justify-between gap-3 rounded-full glass glass-hairline px-3 py-2 sm:px-4">
         <a
           href="#top"
-          className="t-focus-ring font-mono text-[13px] uppercase tracking-[0.16em] text-ink"
+          className="t-focus-ring rounded-full px-2 py-1 text-sm font-medium tracking-[-0.02em] text-ink"
         >
           {site.name}
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-6 md:flex" aria-label="Primary">
           {nav.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="t-focus-ring text-sm text-muted transition-colors duration-150 hover:text-ink"
+              className="t-focus-ring hover-ink rounded-full text-sm text-muted"
             >
               {item.label}
             </a>
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5">
           <ThemeControl />
           <a
             href="#contact"
-            className="t-press t-focus-ring hidden bg-ink px-4 py-2 text-sm text-canvas md:inline-flex"
+            className="t-press t-focus-ring hidden rounded-full bg-accent px-4 py-2 text-sm text-accent-ink md:inline-flex"
           >
-            Start a project
+            Get in touch
           </a>
           <button
             type="button"
-            className="t-press t-press--icon t-focus-ring inline-flex h-10 items-center border border-line px-3 text-sm text-ink md:hidden"
+            className="t-press t-focus-ring inline-flex h-10 items-center rounded-full px-3 text-sm text-ink md:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? 'Close menu' : 'Open menu'}
@@ -85,7 +85,7 @@ export function Nav() {
       {open || closing ? (
         <div
           id="mobile-nav"
-          className={`t-dropdown border-t border-line bg-surface px-5 py-3 md:hidden ${
+          className={`t-dropdown pointer-events-auto mx-auto mt-2 w-full max-w-5xl rounded-3xl glass-strong glass-hairline px-4 py-3 md:hidden ${
             open ? 'is-open' : ''
           } ${closing ? 'is-closing' : ''}`}
         >
@@ -94,7 +94,7 @@ export function Nav() {
               <a
                 key={item.href}
                 href={item.href}
-                className="t-focus-ring py-3 text-sm text-ink"
+                className="t-focus-ring rounded-xl px-2 py-3 text-sm text-ink"
                 onClick={closeMenu}
               >
                 {item.label}
@@ -102,10 +102,10 @@ export function Nav() {
             ))}
             <a
               href="#contact"
-              className="t-focus-ring py-3 text-sm text-ink"
+              className="t-focus-ring rounded-xl px-2 py-3 text-sm text-ink"
               onClick={closeMenu}
             >
-              Start a project
+              Get in touch
             </a>
           </nav>
         </div>
