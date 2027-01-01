@@ -8,7 +8,6 @@ export type Project = {
   summary: string
   image: string
   href: string
-  accent: string
 }
 
 export type Social = {
@@ -21,11 +20,13 @@ export const site = {
   name: 'workwithdhis',
   person: 'Dhis',
   role: 'Product designer and developer',
-  tagline: 'I design and build products with a hard edge and a quiet finish.',
+  headline: 'Quiet products. Exact craft.',
+  tagline:
+    'I design and build interfaces that stay clear in real use, with the finish of a product page and the calm of a well-kept document.',
   intro:
-    'A studio practice for teams that want the work to look exact and the product to hold up in real use.',
+    'A studio practice for teams that want fewer distractions, clearer decisions, and a product people trust.',
   about:
-    'I work across product design and front-end development, from the first structure to the shipped interface. The aim is the same every time: fewer distractions, clearer decisions, and a product people trust.',
+    'I work across product design and front-end development, from the first structure to the shipped interface. The aim stays the same: make the work easy to read, easy to use, and hard to confuse.',
   email: 'hello@workwithdhis.com',
   location: 'Available for selected projects',
   copyrightYear: '2027',
@@ -65,7 +66,6 @@ export const projects: Project[] = [
       'A quiet marketing site for a logistics studio, built around large type and a restrained product gallery.',
     image: '/projects/northline.svg',
     href: 'https://example.com/northline',
-    accent: '#8a6a3d',
   },
   {
     id: 'lumen',
@@ -76,7 +76,6 @@ export const projects: Project[] = [
       'An editorial product interface for a lighting brand, with a warm palette and a focused shopping path.',
     image: '/projects/lumen.svg',
     href: 'https://example.com/lumen',
-    accent: '#6d5a3a',
   },
   {
     id: 'atlas',
@@ -87,7 +86,6 @@ export const projects: Project[] = [
       'An operations dashboard that turns dense reporting into a calm daily workspace.',
     image: '/projects/atlas.svg',
     href: 'https://example.com/atlas',
-    accent: '#4f5d45',
   },
   {
     id: 'harbor',
@@ -98,7 +96,6 @@ export const projects: Project[] = [
       'A companion app for a members club, designed around short sessions and a single primary action.',
     image: '/projects/harbor.svg',
     href: 'https://example.com/harbor',
-    accent: '#3f4a52',
   },
 ]
 
