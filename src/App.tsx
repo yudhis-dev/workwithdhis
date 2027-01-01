@@ -9,15 +9,16 @@ import { ThemeProvider } from './theme'
 function App() {
   return (
     <ThemeProvider>
-      <div className="min-h-svh bg-canvas text-ink">
+      <div className="page-shell text-ink">
+        <div className="page-mesh" aria-hidden="true" />
         <a href="#main" className="skip-link t-focus-ring">
           Skip to content
         </a>
         <Nav />
         <main id="main">
           <Hero />
-          <About />
           <ProjectGallery />
+          <About />
           <Contact />
         </main>
         <Footer />
